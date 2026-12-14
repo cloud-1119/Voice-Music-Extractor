@@ -1,0 +1,9 @@
+.spectra/
+docs/spectra/.vector-search.db*
+.venv/
+work/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+packaging/models/
