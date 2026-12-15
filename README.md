@@ -8,6 +8,11 @@ Windows 桌面版的人聲／背景音分離器。一次拖入多個影片、音
 例：`D:\剪片\clip.mp4` → `D:\剪片\clip\clip_vocals.wav`、`clip_background.wav`、`clip_vocals.mp4`、`clip_background.mp4`。
 
 分離在本機以 [Demucs](https://github.com/facebookresearch/demucs) 的 `htdemucs` 模型執行，檔案不會上傳到任何地方。「背景音」是原音扣掉人聲後剩下的全部聲音，包含音樂、音效與環境音。
+### 範例
+
+- [原曲](docs/ヨルシカ - アルジャーノン（OFFICIAL VIDEO） - ヨルシカ _ n-buna Official.mp3)
+- [人聲](docs/ヨルシカ - アルジャーノン_vocals.wav)
+- [背景音](docs/ヨルシカ - アルジャーノン_background.wav)
 
 ## 支援格式與輸出規格
 
